@@ -1,5 +1,10 @@
 # Fallen++
 
+<p align="center">
+  <img src="[https://ornek.com](https://i.ibb.co/XZMq1xvH/75644df1-5d2c-4bd8-b97c-068cc758fb73-removalai-preview.png)" alt="Fallen++ Logosu" width="150" />
+</p>
+
+
 Fallen'ın yeteneklerini koruyup sözdizimini Python'a yaklaştıran, doğrudan x86-64
 assembly üreten deneysel bir programlama dili ve derleyicisi. Sürüm: **0.1.0**.
 
