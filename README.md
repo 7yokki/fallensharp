@@ -6,7 +6,7 @@
 
 
 Fallen'ın yeteneklerini koruyup sözdizimini Python'a yaklaştıran, doğrudan x86-64
-assembly üreten deneysel bir programlama dili ve derleyicisi. Sürüm: **0.1.0**.
+assembly üreten deneysel bir programlama dili ve derleyicisi. Sürüm: **0.3.0**.
 
 Fallen++ kaynak dosyaları `.fpp` uzantılıdır. Derleyici `.fpp` → GNU assembly →
 `as` → `ld` zincirini kullanır; araya C derleyicisi girmez.
